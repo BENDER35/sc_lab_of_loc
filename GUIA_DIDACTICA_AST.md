@@ -1,0 +1,66 @@
+# Guía didáctica: SC Lab of LOC — Local Cybersecurity Lab (Defensive)
+
+[Español](README.md) · [English](README_EN.md) · [Bable/Asturianu](README_AST.md) · [Guía ES](GUIA_DIDACTICA.md) · [Guía EN](GUIA_DIDACTICA_EN.md) · [Guía AST](GUIA_DIDACTICA_AST.md)
+
+## Oxetivu
+
+Aprender a usar `scripts/analysis/analyze_sample.sh` pasu a pasu, entender cada opción y comprobar el resultáu.
+
+## Antes d’empezar
+
+Educational / defensive only. This repository helps you build an isolated local cybersecurity lab to learn safely: network isolation, Office hardening, macro analysis, and detection. It does not contain malware, backdoors, remote-access tooling, or instructions for unauthorized access.
+
+## Pasu 1. Preparar l’entornu
+
+```bash
+git clone https://github.com/BENDER35/sc_lab_of_loc.git
+cd sc_lab_of_loc
+chmod +x scripts/analysis/analyze_sample.sh
+```
+
+## Pasu 2. Probar de forma segura
+
+Executa primero l’ayuda o’l modo simulación (si esiste) y llee la salida:
+
+```bash
+./scripts/analysis/analyze_sample.sh --help
+```
+
+## Pasu 3. Executar un casu real
+
+```bash
+- Linux host with VirtualBox (`VBoxManage`).
+- At least 16 GB RAM recommended for two VMs.
+- Windows evaluation VM **you own/control** and a Linux VM (e.g., REMnux/Ubuntu) for analysis.
+- No bridged adapter for lab VMs unless you explicitly know why.
+The script creates/uses a host-only or internal network profile and prints VM attachment commands. **Do not attach lab VMs to bridged/NAT if you want strict isolation.**
+Run PowerShell as Administrator in the Windows VM:
+```
+
+## Pasu 4. Comprobar
+
+- Mira los ficheros xeneraos y la salida de terminal.
+- Usa `git status` pa confirmar que nun hai cambeos inesperaos.
+- Si da fallu, vuelve executar con `--help` y revisa los requisitos.
+
+## Exercicios
+
+1. Executa el script con cada opción principal y anota les diferencies.
+2. Cambia un parámetru y esplica cómo cambia’l resultáu.
+3. Restaura l’estáu inicial con `git checkout -- .`.
+
+## Problemes habituales
+
+| Síntoma | Aición |
+|---|---|
+| `Permission denied` | `chmod +x scripts/analysis/analyze_sample.sh` |
+| Falta un módulu de Python | `python3 -m pip install <módulu>` |
+| L’espeyu nun sincroniza | Comprueba los secretos `GITLAB_TOKEN` / `GH_TOKEN` |
+
+## Glosariu
+
+- **script**: ficheru con instrucciones pa automatizar una xera.
+- **espeyu**: copia idéntica del repositoriu n’otra plataforma.
+- **dry-run**: simulación que nun cambia nada.
+
+Pa más contestu: Educational / defensive only. This repository helps you build an isolated local cybersecurity lab to learn safely: network isolation, Office hardening, macro analysis, and detection. It does not contain malware, backdoors, remote-access tooling, or instructions for unauthorized access..
