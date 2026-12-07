@@ -1,4 +1,9 @@
-# SC Lab of LOC — Local Cybersecurity Lab (Defensive)
+# Mirror Status
+- GitHub: https://github.com/BENDER35/sc_lab_of_loc
+- GitLab: https://gitlab.com/BENDER_5000/sc_lab_of_loc
+
+This project is mirrored between GitHub and GitLab for backup and accessibility.
+
 
 > **Educational / defensive only.** This repository helps you build an **isolated local cybersecurity lab** to learn safely: network isolation, Office hardening, macro analysis, and detection. It does **not** contain malware, backdoors, remote-access tooling, or instructions for unauthorized access.
 
